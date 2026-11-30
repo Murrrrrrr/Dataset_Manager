@@ -1,0 +1,31 @@
+project:
+  name: Cell Dataset Manager
+  version: "0.1.0"
+  description: Biomedical microscopy datasets management
+
+environment:
+  python_version: "3.11"
+
+dataset:
+  raw_read_only: true
+
+  paths:
+    raw: datasets/raw
+    staging: datasets/staging
+    normalized: datasets/normalized
+    exports: datasets/exports
+    reports: datasets/reports
+
+  coordinate_system:
+    origin: top_left
+    x_axis: right
+    y_axis: down
+    unit: pixel
+
+duplicate_check:
+  iou_thresholds:
+    high: 0.90
+    possible: 0.50
+
+  auto_merge: false
+  auto_delete: false

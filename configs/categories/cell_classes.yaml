@@ -1,0 +1,19 @@
+dataset_type: cells
+
+canonical_categories:
+  - id: 1
+    name: RBC
+    description: Red blood cells
+
+  - id: 2
+    name: WBC
+    description: White blood cells
+
+  - id: 3
+    name: PLT
+    description: Platelet
+
+source_mappings:
+  labelme: {}
+
+  yolo: {}

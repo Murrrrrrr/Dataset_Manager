@@ -1,0 +1,14 @@
+dataset_type: vessel_wall
+
+canonical_categories:
+  - id: 1
+    name: vessel_wall
+    description: Vessel wall annotation
+
+# 只有真实数据中确实存在血管内部区域标注时，
+# 才在这里增加 vessel_region。
+
+source_mappings:
+  labelme: {}
+
+  yolo: {}
